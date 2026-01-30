@@ -1,0 +1,21 @@
+cmd stuff
+
+shutdown -i
+
+arp -a
+
+ipconfig
+ipconfig /all
+ipconfig /all |findstr "something"
+
+dir
+
+cd
+
+dir ..
+
+systeminfo	
+
+shutdown /s /t (seconds)
+
+shutdown /a
